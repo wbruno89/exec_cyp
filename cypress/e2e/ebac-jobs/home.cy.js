@@ -2,7 +2,7 @@
 
 describe("Teste para a home", () => {
   beforeEach(() => {
-    cy.visit("https://agenda-contatos-react.vercel.app/");
+    cy.visit("https://ebac-agenda-contatos-tan.vercel.app/");
   });
   // -- TESTE DE INCLUSÃO
   it("Deve incluir informações no formulário", () => {
